@@ -6,7 +6,7 @@ Notes for January 2025
 ### 1/8/2025
 - Created template button mappings for controllers
 ### 1/10/2025
-- Created the wiki
+- Touched Up key bindings, created the wiki, added issue [#1](https://github.com/bbontrager89/9430-reefscape2025/issues/1)
 
 ## Dylan
 ### 1/9/2025
