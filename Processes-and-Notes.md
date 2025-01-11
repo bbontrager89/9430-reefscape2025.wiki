@@ -1,0 +1,15 @@
+For all processes and notes, please document findings here. With each top-level heading separated by month and a second-level heading separating individual user notes, use a new 3rd-level subheading for every entry. (Example: \#\#\#20241024 Notes or \#\#\#Vision Processing Notes).
+
+# January 2025
+Notes for January 2025
+## Titus
+### 1/8/2025
+- Created template button mappings for controllers
+### 1/10/2025
+- Created the wiki
+
+# February 2025
+Notes for February 2025
+
+# March 2025
+Notes for March 2025
