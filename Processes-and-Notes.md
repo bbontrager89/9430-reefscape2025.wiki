@@ -13,6 +13,7 @@ Notes for January 2025
 ### 1/11/2025
 - Finished all key bind templating (390 lines of code 🥲)
 - Helped to fix issue [#1](https://github.com/bbontrager89/9430-reefscape2025/issues/1)
+- Added issues #2, #3, and #4
 
 ## Dylan
 ### 1/9/2025
