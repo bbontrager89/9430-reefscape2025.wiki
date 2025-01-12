@@ -2,17 +2,24 @@ For all processes and notes, please document findings here. With each top-level 
 
 # January 2025
 Notes for January 2025
+
 ## Titus
 ### 1/8/2025
 - Created template button mappings for controllers
 ### 1/10/2025
-- Touched Up key bindings, created the wiki, added issue [#1](https://github.com/bbontrager89/9430-reefscape2025/issues/1)
+- Touched Up key bindings
+- created the wiki
+- Added issue [#1](https://github.com/bbontrager89/9430-reefscape2025/issues/1)
+### 1/11/2025
+- Finished all key bind templating (390 lines of code 🥲)
+- Helped to fix issue [#1](https://github.com/bbontrager89/9430-reefscape2025/issues/1)
 
 ## Dylan
 ### 1/9/2025
 - Copied code from PoseEstimatorSubSystem and DriveSubSystem to the new version
 ### 1/10/2025
 - Copied code from AlignCommand to the new version
+
 # February 2025
 Notes for February 2025
 
