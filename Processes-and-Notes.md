@@ -19,6 +19,8 @@ Notes for January 2025
 - Copied code from PoseEstimatorSubSystem and DriveSubSystem to the new version
 ### 1/10/2025
 - Copied code from AlignCommand to the new version
+### 1/11/2025
+- Helped to fix issue [#1](https://github.com/bbontrager89/9430-reefscape2025/issues/1)
 
 # February 2025
 Notes for February 2025
