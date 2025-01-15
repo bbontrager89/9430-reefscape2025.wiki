@@ -16,6 +16,8 @@ Notes for January 2025
 - Added issues [#2](https://github.com/bbontrager89/9430-reefscape2025/issues/2), [#3](https://github.com/bbontrager89/9430-reefscape2025/issues/3), and [#4](https://github.com/bbontrager89/9430-reefscape2025/issues/4)
 ### 1/13/2025
 - Created template for the ElevatorSubsytem of [#2](https://github.com/bbontrager89/9430-reefscape2025/issues/2)
+### 1/14/2025
+- Helped calibrate cameras, more templating, also "robot when?"
 
 ## Dylan
 ### 1/9/2025
