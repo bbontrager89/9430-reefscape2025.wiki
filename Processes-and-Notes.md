@@ -26,6 +26,8 @@ Notes for January 2025
 - Copied code from AlignCommand to the new version
 ### 1/11/2025
 - Helped to fix issue [#1](https://github.com/bbontrager89/9430-reefscape2025/issues/1)
+### 1/16/2025
+- Added the basic structure of LightControlSubsystem
 
 # February 2025
 Notes for February 2025
