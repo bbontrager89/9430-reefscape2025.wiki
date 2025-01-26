@@ -18,6 +18,14 @@ Notes for January 2025
 - Created template for the ElevatorSubsytem of [#2](https://github.com/bbontrager89/9430-reefscape2025/issues/2)
 ### 1/14/2025
 - Helped calibrate cameras, more templating, also "robot when?"
+### 1/23/2025
+- Prepare elevator subsystem for testing
+### 1/24/2025
+- Struggle with Rev hardware client on soft limit values for the elevator
+### 1/25/2025
+- Give up on trying to use Rev hardware client and make my own soft limits in code
+- Give up on using the Spark flex's closed loop PID controller and make my own in code
+- Resolve both sub-issues for [#2](https://github.com/bbontrager89/9430-reefscape2025/issues/2)
 
 ## Dylan
 ### 1/9/2025
