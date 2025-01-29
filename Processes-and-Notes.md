@@ -26,6 +26,9 @@ Notes for January 2025
 - Give up on trying to use Rev hardware client and make my own soft limits in code
 - Give up on using the Spark flex's closed loop PID controller and make my own in code
 - Resolve both sub-issues for [#2](https://github.com/bbontrager89/9430-reefscape2025/issues/2)
+### 1/28/2025
+- Changed a value in rev hardware client that fixed the soft limit
+- Created a elevator debugging elastic dashboard layout
 
 ## Dylan
 ### 1/9/2025
