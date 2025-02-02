@@ -43,5 +43,10 @@ Notes for January 2025
 # February 2025
 Notes for February 2025
 
+## Titus
+### 2/1/2025
+- I did a lot of work on the [Coral Manipulator Subsystem (#3)](https://github.com/bbontrager89/9430-reefscape2025/issues/3)
+
+
 # March 2025
 Notes for March 2025
